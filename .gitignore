@@ -1,0 +1,20 @@
+# Backend
+backend/.venv/
+backend/.env
+backend/signova.db
+backend/media/
+backend/.pytest_cache/
+__pycache__/
+*.pyc
+
+# Frontend (see frontend/.gitignore for the rest)
+frontend/node_modules/
+frontend/.next/
+frontend/.env*
+!frontend/.env.example
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
